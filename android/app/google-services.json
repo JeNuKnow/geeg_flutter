@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "350920754147",
+    "project_id": "geeg-78884",
+    "storage_bucket": "geeg-78884.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350920754147:android:4ca039acb13e68c53016d6",
+        "android_client_info": {
+          "package_name": "com.example.geeg_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9B6DdNhQv8B0bedU5tMWVhvTUEtkzyu4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

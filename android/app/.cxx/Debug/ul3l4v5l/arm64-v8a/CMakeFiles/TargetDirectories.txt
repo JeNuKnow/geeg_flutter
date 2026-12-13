@@ -1,0 +1,2 @@
+C:/Users/jenuk/app4/geeg/geeg_flutter/android/app/.cxx/Debug/ul3l4v5l/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/jenuk/app4/geeg/geeg_flutter/android/app/.cxx/Debug/ul3l4v5l/arm64-v8a/CMakeFiles/rebuild_cache.dir

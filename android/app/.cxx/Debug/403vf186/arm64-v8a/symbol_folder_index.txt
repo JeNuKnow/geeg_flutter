@@ -1,0 +1,1 @@
+C:\Users\walter\Documents\GitHub\Connectify\geeg_flutter\build\app\intermediates\cxx\Debug\403vf186\obj\arm64-v8a

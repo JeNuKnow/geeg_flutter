@@ -1,0 +1,1 @@
+C:\Users\walter\Documents\GitHub\Connectify\geeg_flutter\build\app\intermediates\cxx\RelWithDebInfo\2o162c4e\obj\x86_64
