@@ -1,16 +1,23 @@
-# geeg_flutter
 
-A new Flutter project.
+# GEEG
+
+A real-time local gig marketplace built with Flutter, Supabase (PostgreSQL), and Firebase Auth.
+
+> **2nd Place (out of 50+ teams)** — National "Hardcore Entrepreneur" Hackathon, Polytechnic University of Bucharest (March 2025).
+
+## Features
+* **Real-time Job Updates:** Live data streams for instant gig posting and job status updates.
+* **Authentication:** User sign-up and session management powered by Firebase Auth.
+* **Relational Data & Security:** Structured PostgreSQL schema protected with Row-Level Security (RLS) policies.
+* **Media Pipeline:** Native image uploads handled through Supabase Storage.
+
+## Tech Stack
+* **Frontend:** Flutter (Dart)
+* **Backend & Database:** Supabase (PostgreSQL, Realtime, Storage)
+* **Authentication:** Firebase Auth
 
 ## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/JeNuKnow/](https://github.com/JeNuKnow/)<repo-name>.git
+   cd <repo-name>
