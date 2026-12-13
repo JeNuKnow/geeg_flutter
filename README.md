@@ -15,9 +15,3 @@ A real-time local gig marketplace built with Flutter, Supabase (PostgreSQL), and
 * **Frontend:** Flutter (Dart)
 * **Backend & Database:** Supabase (PostgreSQL, Realtime, Storage)
 * **Authentication:** Firebase Auth
-
-## Getting Started
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/JeNuKnow/](https://github.com/JeNuKnow/)<repo-name>.git
-   cd <repo-name>
